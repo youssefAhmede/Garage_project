@@ -1,0 +1,18 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database (local only)
+db.sqlite3
+
+# Collected static files
+staticfiles/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
